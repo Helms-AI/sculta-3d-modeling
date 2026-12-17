@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "diffTarget": 90,
+  "maturityCeiling": 95,
+  "baseline": {
+    "lines": { "covered": 85, "total": 85 },
+    "statements": { "covered": 85, "total": 85 },
+    "functions": { "covered": 4, "total": 4 },
+    "branches": { "covered": 23, "total": 23 }
+  }
+}

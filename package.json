@@ -1,0 +1,37 @@
+{
+  "name": "sculta-3d-modeling",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Build editable 3D models with Sculta, check geometry, preview assemblies and export meshes or Blender scenes.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "tsc && c8 node --test test/*.test.mts && node test/coverage.mts",
+    "model": "node skills/sculta-3d-modeling/scripts/sculta.mts"
+  },
+  "c8": {
+    "all": true,
+    "include": [
+      "skills/**/*.mts"
+    ],
+    "extension": [
+      ".mts"
+    ],
+    "reporter": [
+      "text",
+      "json-summary"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "c8": "12.0.0",
+    "typescript": "7.0.2"
+  },
+  "overrides": {
+    "glob": "15.0.5",
+    "minimatch": "11.0.13"
+  }
+}
